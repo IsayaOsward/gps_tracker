@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "441285938268",
+    "project_id": "traintracker-6d24b",
+    "storage_bucket": "traintracker-6d24b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:441285938268:android:9f95fbffe46ed009efaa99",
+        "android_client_info": {
+          "package_name": "com.example.map_tracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-dM0iBj0PjZ-eUSgKDUd06fvCAtZbpkI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
